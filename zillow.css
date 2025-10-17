@@ -1,0 +1,286 @@
+/* ========== GOOGLE FONTS IMPORT ========== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap');
+
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6f7fb;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* ========== NAVIGATION BAR ========== */
+nav {
+  background-color: #fff;
+  color: #000;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+li {
+  font-size: 17px;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+li:hover {
+  color: #006aff;
+}
+
+.zillow img {
+  height: 45px;
+}
+
+/* ========== HERO SECTION ========== */
+.main {
+  height: 500px;
+  background-image: url(sir.photo.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+  color: #0800ff;
+}
+
+.agents {
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-family: 'Merriweather', serif;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.placeholder input {
+  width: 480px;
+  height: 55px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  text-align: center;
+  border: 2px solid black;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  color: black;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========== SIGN IN SECTION ========== */
+.parent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  margin: 60px auto;
+  width: 85%;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 40px 20px;
+}
+
+.child1 {
+  text-align: center;
+  width: 45%;
+}
+
+.child1 h1 {
+  color: #006aff;
+  font-size: 1.8rem;
+  font-family: 'Merriweather', serif;
+  margin-bottom: 15px;
+}
+
+.child1 p {
+  font-size: 1.1rem;
+  color: #444;
+  font-family: 'Poppins', sans-serif;
+}
+
+#man {
+  width: 120px;
+  height: 40px;
+  background-color: #006aff;
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s;
+}
+
+#man:hover {
+  background-color: #004dcc;
+}
+
+.child2 {
+  height: 20vw;
+  width: 30vw;
+  background-image: url(dollar.photo.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.6s ease-in-out;
+}
+
+.child2:hover {
+  transform: scale(1.1);
+}
+
+/* ========== BUY / SELL / RENT SECTION ========== */
+.principal {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 60px auto;
+  width: 90%;
+}
+
+.principal > div {
+  height: 450px;
+  width: 320px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.4s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.principal > div:hover {
+  transform: translateY(-10px);
+}
+
+.buy, .sell, .rent {
+  height: 150px;
+  width: 150px;
+  margin: 0 auto;
+  border-radius: 24px;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-top: 30px;
+}
+
+.buy {
+  background-image: url(buy.photo.webp);
+}
+
+.sell {
+  background-image: url(sell2.photo.webp);
+}
+
+.rent {
+  background-image: url(rent.photo.webp);
+}
+
+#nan {
+  width: 180px;
+  height: 38px;
+  background-color: #006aff;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  margin-top: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+}
+
+#nan:hover {
+  background-color: #004dcc;
+}
+
+/* ========== ABOUT SECTION ========== */
+.last {
+  background-color: #f0f4f8;
+  padding: 50px 0;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.last h3 {
+  color: #006aff;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-family: 'Merriweather', serif;
+}
+
+.last p {
+  width: 80%;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 40px 40px 0 0;
+  font-size: 0.9rem;
+  margin-top: 50px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .parent {
+    flex-direction: column;
+  }
+
+  .child1, .child2 {
+    width: 90%;
+  }
+
+  .principal {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .principal > div {
+    width: 90%;
+  }
+
+  .placeholder input {
+    width: 90%;
+  }
+}
